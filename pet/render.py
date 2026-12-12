@@ -15,7 +15,7 @@ from __future__ import annotations
 
 from xml.sax.saxutils import escape
 
-from .sprites import PALETTE, STAGES, sprite_layers
+from .sprites import MOODS, PALETTE, STAGES, sprite_layers
 
 # XP thresholds from CONTRACT.md, needed to show progress *within* the
 # current stage rather than from zero.
@@ -364,6 +364,15 @@ def render_svg(state):
     pet = state["pet"]
     stage = pet["stage"]
     mood = pet["mood"]
+    if stage not in STAGES:
+        raise ValueError(
+            "unknown stage %r (expected one of %s)"
+            % (stage, ", ".join(STAGES))
+        )
+    if mood not in MOODS:
+        raise ValueError(
+            "unknown mood %r (expected one of %s)" % (mood, ", ".join(MOODS))
+        )
     name = pet.get("name") or "Pip"
     level = int(pet.get("level") or 1)
     health = _clamp(int(round(float(pet.get("health") or 0))), 0, 100)
