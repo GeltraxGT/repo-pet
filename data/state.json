@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T13:34:43Z",
+  "username": "GeltraxGT",
+  "source": "github-graphql+public-events",
+  "totals": {
+    "commits_12m": 3867,
+    "pull_requests_opened_12m": 43,
+    "pull_requests_merged_12m": 40,
+    "reviews_12m": 0,
+    "issues_opened_12m": 40,
+    "issues_closed_12m": 30,
+    "contributions_12m": 3988
+  },
+  "recent": {
+    "commits_7d": 592,
+    "commits_28d": 689,
+    "active_days_28d": 13,
+    "last_active_date": "2026-12-12",
+    "days_since_active": 0
+  },
+  "pet": {
+    "name": "Pip",
+    "stage": "elder",
+    "stage_index": 4,
+    "level": 15,
+    "xp": 4916,
+    "xp_next_stage": 8000,
+    "health": 89,
+    "mood": "thriving"
+  },
+  "feeding_log": [
+    {
+      "date": "2026-12-12T13:34:29Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/repo-pet: Slice C: CLI + daily refresh automation",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:34:25Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #2 in GeltraxGT/repo-pet: Slice B: pixel sprites, animated SVG render, pet home web UI",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:34:19Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/repo-pet: Slice A: pet core model + activity fetch",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:32:23Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #4 in GeltraxGT/agent-arena: Slice C: specs + CLI",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:32:19Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/agent-arena: Slice B: web UI \u2014 leaderboard + match replay",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:32:16Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #2 in GeltraxGT/agent-arena: Slice A: arena core \u2014 competitors, judge, match runner, events",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:56Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/agent-factory: Slice C: CLI, publish, gallery (factory/cli.py, factory/publish.py, web/)",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:51Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #2 in GeltraxGT/agent-factory: Slice B: generation templates (factory/generate.py, factory/templates.py)",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:49Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/decision-memory: Slice C: web UI (ask + timeline)",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:46Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/agent-factory: Slice A: classification (factory/classify.py)",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:36Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #2 in GeltraxGT/skill-composer: Slice B: web UI (task in, workflow visualised, download)",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:22Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/idea-incubator: Slice C: CLI + daily hatch workflow + seed prototypes",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:19Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/idea-incubator: Slice A: idea generation + prototype templates + smoke harness",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:13Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #2 in GeltraxGT/decision-memory: Slice B: hybrid retrieval + cited answers + CLI",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:08Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/skill-composer: Slice C: catalogue snapshot from Skill-Info know.md",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:30:02Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/commit-composer: Slice C: CLI compose/list",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:29:59Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/commit-composer: Slice A: ingest + mapping + MIDI/WAV/poster",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:29:33Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/living-readme: Slice C: generator CLI, demo page, refresh workflow",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:29:32Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/decision-memory: Slice A: ingest + decision extraction + secret scan",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:29:30Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/living-readme: Slice A: activity state mapping + real-data fetch",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T13:28:58Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/bug-zoo: Slice A: core \u2014 specimens, harness, fixer agents",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T10:50:53Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/agent-swarm-theatre: Slice C: specs, shows tooling and CLI",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T10:50:29Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #2 in GeltraxGT/agent-swarm-theatre: Slice B: theatre web UI (live + replay)",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T10:50:26Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/agent-swarm-theatre: Slice A: orchestrator, worker agents, event system",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T07:42:46Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/paper-to-playable: Slice C: CLI + gallery web UI",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T07:42:40Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #2 in GeltraxGT/paper-to-playable: Slice B: template library (\u22658 playable families)",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T07:42:35Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/paper-to-playable: Slice A: ingest + extraction + classifier",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T07:03:37Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #3 in GeltraxGT/ci-healer: Slice C: PR flow + dashboard web UI",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T07:03:34Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #2 in GeltraxGT/ci-healer: Slice B: diagnosis engine + fix generators + safety rails + CLI",
+      "count": 1
+    },
+    {
+      "date": "2026-12-12T07:03:31Z",
+      "kind": "closed_issue",
+      "label": "Closed issue #1 in GeltraxGT/ci-healer: Slice A: watch + log fetch/parse",
+      "count": 1
+    }
+  ]
+}
