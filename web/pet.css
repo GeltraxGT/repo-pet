@@ -1,0 +1,530 @@
+/* Repo Pet home. Vanilla CSS, no external resources.
+   Palette matches Pip's pixel art (pet/sprites.py). */
+
+:root {
+  --bg: #f7f3e8;
+  --card: #fffdf6;
+  --ink: #24313a;
+  --muted: #5a6b76;
+  --border: #24313a;
+  --teal: #2a9d84;
+  --teal-soft: #d9f2e9;
+  --violet: #8f7bf3;
+  --amber: #d97b2f;
+  --red: #d64545;
+  --blue: #3d8bc2;
+  --sleep: #5a6bb0;
+  --track: #e3eaee;
+  --shadow: rgba(36, 49, 58, 0.16);
+  --focus: #1a6fd4;
+  --skeleton: #e8e2d2;
+  --skeleton-shine: #f4efe0;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #17222b;
+    --card: #1f2d38;
+    --ink: #eef4f2;
+    --muted: #a9bcc4;
+    --border: #0d141a;
+    --teal-soft: #24443c;
+    --track: #31424e;
+    --shadow: rgba(0, 0, 0, 0.45);
+    --focus: #7db8ff;
+    --skeleton: #2a3a46;
+    --skeleton-shine: #354856;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Verdana, Geneva, "DejaVu Sans", sans-serif;
+  line-height: 1.55;
+}
+
+.wrap {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -48px;
+  z-index: 10;
+  background: var(--card);
+  color: var(--ink);
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 14px;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* Header ------------------------------------------------------------ */
+
+.site-header {
+  padding: 40px 0 8px;
+}
+
+.eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+h1 {
+  margin: 6px 0 10px;
+  font-size: clamp(1.9rem, 5vw, 2.7rem);
+  line-height: 1.15;
+}
+
+.lede {
+  max-width: 42rem;
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.generated {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Cards ------------------------------------------------------------- */
+
+.card {
+  background: var(--card);
+  border: 2px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 var(--shadow);
+}
+
+.section {
+  margin: 22px 0;
+  padding: 22px 24px;
+}
+
+.section h2 {
+  margin-top: 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.small {
+  font-size: 0.88rem;
+}
+
+code {
+  font-family: ui-monospace, "DejaVu Sans Mono", monospace;
+  font-size: 0.92em;
+  background: var(--teal-soft);
+  border-radius: 4px;
+  padding: 0 4px;
+}
+
+/* Hero + stats ------------------------------------------------------ */
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: 22px;
+  margin-top: 22px;
+  align-items: start;
+}
+
+.hero-card {
+  margin: 0;
+  padding: 14px;
+}
+
+.hero-media {
+  position: relative;
+  aspect-ratio: 4 / 3;
+}
+
+.hero-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  image-rendering: pixelated;
+}
+
+.hero-card figcaption {
+  padding: 10px 4px 2px;
+  font-size: 0.95rem;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.stat {
+  padding: 14px 16px;
+}
+
+.stat-wide {
+  grid-column: 1 / -1;
+}
+
+.stat h3 {
+  margin: 0 0 4px;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.stat-value {
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: bold;
+  line-height: 1.2;
+  text-transform: capitalize;
+}
+
+.stat-unit {
+  font-size: 1rem;
+  color: var(--muted);
+  text-transform: none;
+}
+
+.stat-note {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.mood-dot {
+  display: inline-block;
+  width: 0.62em;
+  height: 0.62em;
+  margin-right: 0.18em;
+  border: 2px solid var(--border);
+  border-radius: 50%;
+  background: var(--track);
+  vertical-align: baseline;
+}
+
+.mood-dot[data-mood="thriving"] { background: var(--teal); }
+.mood-dot[data-mood="content"] { background: var(--blue); }
+.mood-dot[data-mood="hungry"] { background: var(--amber); }
+.mood-dot[data-mood="sleeping"] { background: var(--sleep); }
+
+.meter {
+  height: 14px;
+  margin-top: 8px;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  background: var(--track);
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0;
+  background: var(--teal);
+  transition: width 0.6s ease;
+}
+
+.meter-fill[data-band="mid"] { background: #e8a13d; }
+.meter-fill[data-band="low"] { background: var(--red); }
+.meter-xp .meter-fill { background: var(--violet); }
+
+/* Loading skeleton -------------------------------------------------- */
+
+.skeleton {
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+  background: linear-gradient(
+    100deg,
+    var(--skeleton) 40%,
+    var(--skeleton-shine) 50%,
+    var(--skeleton) 60%
+  );
+  background-size: 220% 100%;
+  animation: skeleton-shine 1.4s linear infinite;
+}
+
+.skeleton-hero::after {
+  content: "Waking Pip up…";
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--muted);
+  font-weight: bold;
+}
+
+@keyframes skeleton-shine {
+  from { background-position: 120% 0; }
+  to { background-position: -100% 0; }
+}
+
+/* Error state ------------------------------------------------------- */
+
+.error-card {
+  margin: 22px 0;
+  padding: 26px 28px;
+  border-color: var(--red);
+}
+
+.error-card h2 {
+  margin-top: 0;
+}
+
+.button {
+  font: inherit;
+  font-weight: bold;
+  color: #ffffff;
+  background: var(--teal);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  box-shadow: 3px 3px 0 var(--shadow);
+  padding: 9px 18px;
+  cursor: pointer;
+}
+
+.button:hover {
+  filter: brightness(1.07);
+}
+
+.button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--shadow);
+}
+
+/* Activity, history, feeding --------------------------------------- */
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 32px;
+}
+
+.fact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.fact-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 6px 0;
+  border-bottom: 1px dashed var(--track);
+}
+
+.fact-list .fact-value {
+  font-weight: bold;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.chart {
+  margin-top: 8px;
+}
+
+.chart svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.chart .axis-label {
+  fill: var(--muted);
+  font-size: 12px;
+  font-family: inherit;
+}
+
+.chart .grid-line {
+  stroke: var(--track);
+  stroke-width: 1;
+}
+
+.chart .health-line {
+  fill: none;
+  stroke: var(--teal);
+  stroke-width: 2.5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.chart .health-area {
+  fill: var(--teal);
+  opacity: 0.14;
+}
+
+.chart .health-dot {
+  fill: var(--card);
+  stroke: var(--teal);
+  stroke-width: 2;
+}
+
+.empty-state {
+  border: 2px dashed var(--track);
+  border-radius: 10px;
+  padding: 18px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.feeding-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.feeding-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--track);
+}
+
+.feeding-list li:last-child {
+  border-bottom: 0;
+}
+
+.kind-chip {
+  flex: none;
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  padding: 1px 10px;
+  background: var(--teal-soft);
+}
+
+.kind-chip[data-kind="merged_pr"] { background: #e4ddff; }
+.kind-chip[data-kind="closed_issue"] { background: #ffe3ec; }
+.kind-chip[data-kind="review"] { background: #fff0cf; }
+
+@media (prefers-color-scheme: dark) {
+  .kind-chip[data-kind="merged_pr"] { background: #3a3260; }
+  .kind-chip[data-kind="closed_issue"] { background: #5a3040; }
+  .kind-chip[data-kind="review"] { background: #5a4a24; }
+}
+
+.feeding-label {
+  flex: 1 1 16rem;
+  overflow-wrap: anywhere;
+}
+
+.feeding-date {
+  color: var(--muted);
+  font-size: 0.88rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Explainer + integration ------------------------------------------ */
+
+.model-list li,
+.stage-list li {
+  margin: 6px 0;
+}
+
+.stage-list {
+  columns: 2;
+  padding-left: 1.4rem;
+}
+
+.snippet {
+  overflow-x: auto;
+  background: var(--bg);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.snippet code {
+  background: none;
+  padding: 0;
+  white-space: pre;
+}
+
+.site-footer {
+  padding: 12px 0 40px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* Responsive -------------------------------------------------------- */
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stage-list {
+    columns: 1;
+  }
+}
+
+@media (max-width: 420px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Reduced motion: no shimmer, no transitions.  (The pet SVG's own
+   SMIL animation is part of the image file; the page adds no motion
+   of its own beyond this.) */
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+
+  .meter-fill,
+  .skip-link {
+    transition: none;
+  }
+
+  .button:active {
+    transform: none;
+  }
+}

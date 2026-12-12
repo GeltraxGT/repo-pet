@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pip, the commit sprite — Repo Pet</title>
+<meta name="description" content="Pip is a pixel pet fed by real GitHub activity: commits are food, merged pull requests are treats, closed issues are play.">
+<link rel="stylesheet" href="pet.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to Pip's stats</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <p class="eyebrow">Repo Pet</p>
+    <h1>Pip, the commit sprite</h1>
+    <p class="lede" id="lede">
+      A pixel pet fed by real GitHub activity. Commits are food, merged
+      pull requests are treats, closed issues are play — and quiet days
+      make Pip sleepy.
+    </p>
+    <p class="generated" id="generated" hidden></p>
+  </div>
+</header>
+
+<main id="main" class="wrap" aria-busy="true">
+  <p class="visually-hidden" role="status" id="status">
+    Waking Pip up — loading real GitHub activity…
+  </p>
+
+  <!-- Designed error state, shown only if state.json cannot load. -->
+  <section class="card error-card" id="error-card" hidden
+           aria-labelledby="error-title">
+    <h2 id="error-title">Pip's bowl is empty</h2>
+    <p id="error-message">
+      The pet state could not be loaded, so there is nothing honest to
+      show yet.
+    </p>
+    <p class="muted">
+      This page reads <code>../data/state.json</code>,
+      <code>../data/history.json</code> and
+      <code>../assets/pet.svg</code>, which a daily GitHub Actions job
+      refreshes from the real GitHub API. If you opened this file
+      directly from disk, serve the repository over HTTP instead —
+      browsers block local file fetches.
+    </p>
+    <button type="button" class="button" id="retry-button">
+      Try loading again
+    </button>
+  </section>
+
+  <div id="pet-home">
+    <section class="hero" aria-labelledby="hero-title">
+      <h2 class="visually-hidden" id="hero-title">Pip right now</h2>
+      <figure class="card hero-card">
+        <div class="hero-media" id="hero-media">
+          <div class="skeleton skeleton-hero" aria-hidden="true"></div>
+          <img id="pet-img" src="../assets/pet.svg" width="480" height="360"
+               alt="Pip the commit sprite (loading current stage and mood)">
+        </div>
+        <figcaption class="muted" id="hero-caption">
+          Waking Pip up…
+        </figcaption>
+      </figure>
+
+      <div class="stats" id="stats" aria-label="Pip's current stats">
+        <article class="card stat">
+          <h3>Stage</h3>
+          <p class="stat-value" data-stat="stage">…</p>
+          <p class="stat-note" data-stat="stage-note">loading</p>
+        </article>
+        <article class="card stat">
+          <h3>Level</h3>
+          <p class="stat-value" data-stat="level">…</p>
+          <p class="stat-note">grows with total XP</p>
+        </article>
+        <article class="card stat">
+          <h3>Health</h3>
+          <p class="stat-value">
+            <span data-stat="health">…</span><span class="stat-unit">/100</span>
+          </p>
+          <div class="meter" role="meter" id="health-meter"
+               aria-label="Health" aria-valuemin="0" aria-valuemax="100"
+               aria-valuenow="0">
+            <div class="meter-fill" id="health-fill"></div>
+          </div>
+          <p class="stat-note" data-stat="health-note">loading</p>
+        </article>
+        <article class="card stat">
+          <h3>Mood</h3>
+          <p class="stat-value">
+            <span class="mood-dot" id="mood-dot" aria-hidden="true"></span>
+            <span data-stat="mood">…</span>
+          </p>
+          <p class="stat-note" data-stat="mood-note">loading</p>
+        </article>
+        <article class="card stat stat-wide">
+          <h3>Experience</h3>
+          <p class="stat-value">
+            <span data-stat="xp">…</span><span class="stat-unit"> XP</span>
+          </p>
+          <div class="meter meter-xp" role="meter" id="xp-meter"
+               aria-label="Progress to next stage" aria-valuemin="0"
+               aria-valuemax="100" aria-valuenow="0">
+            <div class="meter-fill" id="xp-fill"></div>
+          </div>
+          <p class="stat-note" data-stat="xp-note">loading</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="card section" aria-labelledby="activity-title">
+      <h2 id="activity-title">What Pip has been eating</h2>
+      <div class="activity-grid">
+        <div>
+          <h3>Recent activity</h3>
+          <ul class="fact-list" id="recent-list">
+            <li class="muted">Loading recent activity…</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Last 12 months</h3>
+          <ul class="fact-list" id="totals-list">
+            <li class="muted">Loading totals…</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted small">
+        Counts are GitHub-reported contributions from the GraphQL API;
+        nothing here is scripted, backdated or farmed.
+      </p>
+    </section>
+
+    <section class="card section" aria-labelledby="history-title">
+      <h2 id="history-title">Health history</h2>
+      <p class="muted" id="history-summary">Loading history…</p>
+      <div class="chart" id="history-chart"></div>
+      <div class="visually-hidden" id="history-table-wrap"></div>
+    </section>
+
+    <section class="card section" aria-labelledby="feeding-title">
+      <h2 id="feeding-title">Feeding log</h2>
+      <p class="muted">
+        The most recent public events that fed Pip, newest first.
+      </p>
+      <ul class="feeding-list" id="feeding-list">
+        <li class="muted">Loading the feeding log…</li>
+      </ul>
+    </section>
+
+    <section class="card section" aria-labelledby="model-title">
+      <h2 id="model-title">How Pip's health works</h2>
+      <p>
+        Health is a deterministic score from 0 to 100, computed from
+        real activity only. The same activity always produces the same
+        Pip — there is no randomness anywhere.
+      </p>
+      <ul class="model-list">
+        <li>
+          <strong>Recency — up to 40 points.</strong>
+          Active today earns all 40; each quiet day since the last
+          contribution costs 10, down to zero.
+        </li>
+        <li>
+          <strong>This week — up to 40 points.</strong>
+          Two points per commit in the last 7 days, capped at
+          20 commits.
+        </li>
+        <li>
+          <strong>Consistency — up to 20 points.</strong>
+          The share of the last 28 days that had any contribution,
+          scaled to 20.
+        </li>
+      </ul>
+      <p>
+        Mood follows from health and quiet days:
+        <strong>sleeping</strong> after 4 or more quiet days, otherwise
+        <strong>thriving</strong> at 80+ health,
+        <strong>content</strong> at 50+, and
+        <strong>hungry</strong> below that.
+      </p>
+      <h3>Experience and evolution</h3>
+      <p>
+        XP comes from the trailing 12 months: a commit is worth 1, an
+        opened issue 2, an opened pull request 3, a review 5, a closed
+        issue 8 and a merged pull request 15. Level grows with the
+        square root of XP, and Pip evolves through six stages:
+      </p>
+      <ol class="stage-list">
+        <li><strong>egg</strong> — 0 XP</li>
+        <li><strong>hatchling</strong> — 50 XP</li>
+        <li><strong>juvenile</strong> — 250 XP</li>
+        <li><strong>adult</strong> — 1,000 XP</li>
+        <li><strong>elder</strong> — 3,000 XP</li>
+        <li><strong>legendary</strong> — 8,000 XP</li>
+      </ol>
+    </section>
+
+    <section class="card section" aria-labelledby="integration-title">
+      <h2 id="integration-title">Put Pip in a README</h2>
+      <p>
+        The animated SVG above is a standalone file
+        (<code>assets/pet.svg</code>), refreshed daily by GitHub
+        Actions whenever the state changes. Embedding it in a profile
+        README is a <strong>proposal pending the owner's
+        approval</strong> — nothing has been added to any profile yet.
+        If approved, the snippet would be:
+      </p>
+      <pre class="snippet" tabindex="0" aria-label="README embed snippet"><code id="embed-snippet">[![Pip, the commit sprite](https://raw.githubusercontent.com/GeltraxGT/repo-pet/main/assets/pet.svg)](https://geltraxgt.github.io/repo-pet/)</code></pre>
+      <button type="button" class="button" id="copy-button">
+        Copy snippet
+      </button>
+      <span class="muted" id="copy-status" role="status"></span>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>
+      Repo Pet · Pip is drawn in code as original pixel art and fed by
+      the GitHub API. A daily GitHub Actions job refreshes the state
+      when it changes, with real dates.
+    </p>
+  </div>
+</footer>
+
+<script src="pet.js"></script>
+</body>
+</html>
