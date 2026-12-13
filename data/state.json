@@ -1,213 +1,177 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T13:36:23.574479Z",
+  "generated_at": "2026-12-13T13:43:03.763463Z",
   "username": "GeltraxGT",
   "source": "github-graphql+public-events",
   "totals": {
-    "commits_12m": 3873,
-    "pull_requests_opened_12m": 45,
-    "pull_requests_merged_12m": 42,
+    "commits_12m": 5477,
+    "pull_requests_opened_12m": 588,
+    "pull_requests_merged_12m": 577,
     "reviews_12m": 0,
-    "issues_opened_12m": 41,
-    "issues_closed_12m": 31,
-    "contributions_12m": 3997
+    "issues_opened_12m": 532,
+    "issues_closed_12m": 505,
+    "contributions_12m": 6698
   },
   "recent": {
-    "commits_7d": 600,
-    "commits_28d": 698,
-    "active_days_28d": 14,
-    "last_active_date": "2026-12-12",
+    "commits_7d": 3326,
+    "commits_28d": 3417,
+    "active_days_28d": 11,
+    "last_active_date": "2026-12-13",
     "days_since_active": 0
   },
   "pet": {
     "name": "Pip",
-    "stage": "elder",
-    "stage_index": 4,
-    "level": 15,
-    "xp": 4968,
-    "xp_next_stage": 8000,
-    "health": 90,
+    "stage": "legendary",
+    "stage_index": 5,
+    "level": 29,
+    "xp": 21000,
+    "xp_next_stage": null,
+    "health": 88,
     "mood": "thriving"
   },
   "feeding_log": [
     {
-      "date": "2026-12-12T13:36:13Z",
+      "date": "2026-12-13T12:58:08Z",
       "kind": "closed_issue",
-      "label": "Closed issue #7 in GeltraxGT/repo-pet: Integration: first real pet state, screenshots, full README",
+      "label": "Closed issue #3 in GeltraxGT/restless-go: Docs: restless Go page + Mandala real SDK",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:34:29Z",
+      "date": "2026-12-13T12:56:28Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/repo-pet: Slice C: CLI + daily refresh automation",
+      "label": "Closed issue #2 in GeltraxGT/restless-go: E2E proof vs reference Node server",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:34:25Z",
+      "date": "2026-12-13T12:56:27Z",
       "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/repo-pet: Slice B: pixel sprites, animated SVG render, pet home web UI",
+      "label": "Closed issue #1 in GeltraxGT/restless-go: Go client from SPEC.md alone (stranger test)",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:34:19Z",
+      "date": "2026-12-13T12:41:46Z",
       "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/repo-pet: Slice A: pet core model + activity fetch",
+      "label": "Closed issue #35 in GeltraxGT/restless: Language independence 1b: language-neutral conformance vectors over raw WebSock\u2026",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:32:23Z",
+      "date": "2026-12-13T12:41:44Z",
       "kind": "closed_issue",
-      "label": "Closed issue #4 in GeltraxGT/agent-arena: Slice C: specs + CLI",
+      "label": "Closed issue #34 in GeltraxGT/restless: Language independence 1a: SPEC audit \u2014 implementable from spec alone",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:32:19Z",
+      "date": "2026-12-13T12:18:20Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/agent-arena: Slice B: web UI \u2014 leaderboard + match replay",
+      "label": "Closed issue #4 in GeltraxGT/pulseboard: Public board read path is a stateful socket, not CDN-native",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:32:16Z",
+      "date": "2026-12-13T12:14:35Z",
       "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/agent-arena: Slice A: arena core \u2014 competitors, judge, match runner, events",
+      "label": "Closed issue #3 in GeltraxGT/pulseboard: Cold start: wire HTTP bootstrap snapshot + service-worker shell/snapshot cache\u2026",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:56Z",
+      "date": "2026-12-13T12:13:14Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/agent-factory: Slice C: CLI, publish, gallery (factory/cli.py, factory/publish.py, web/)",
+      "label": "Closed issue #28 in GeltraxGT/restless: Edge snapshot handler serves identity only \u2014 add gzip/br content negotiation (a\u2026",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:51Z",
+      "date": "2026-12-13T12:10:25Z",
       "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/agent-factory: Slice B: generation templates (factory/generate.py, factory/templates.py)",
+      "label": "Closed issue #2 in GeltraxGT/pulseboard: Persistence: board state is in-memory only and lost on restart",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:49Z",
+      "date": "2026-12-13T11:53:22Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/decision-memory: Slice C: web UI (ask + timeline)",
+      "label": "Closed issue #20 in GeltraxGT/restless: Fix 6: Bridge third-party completeness \u2014 OpenAPI, CORS, webhook HMAC, error sha\u2026",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:46Z",
+      "date": "2026-12-13T11:53:19Z",
       "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/agent-factory: Slice A: classification (factory/classify.py)",
+      "label": "Closed issue #19 in GeltraxGT/restless: Fix 5: Maturity \u2014 pluggable stores, Redis adapter, multi-node fanout",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:36Z",
+      "date": "2026-12-13T11:53:16Z",
       "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/skill-composer: Slice B: web UI (task in, workflow visualised, download)",
+      "label": "Closed issue #17 in GeltraxGT/restless: Fix 3: Debugging \u2014 make Restless curl-able",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:22Z",
+      "date": "2026-12-13T11:53:12Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/idea-incubator: Slice C: CLI + daily hatch workflow + seed prototypes",
+      "label": "Closed issue #16 in GeltraxGT/restless: Fix 2: Bulk rewrites collapse diff advantage",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:19Z",
+      "date": "2026-12-13T11:53:02Z",
       "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/idea-incubator: Slice A: idea generation + prototype templates + smoke harness",
+      "label": "Closed issue #18 in GeltraxGT/restless: Fix 4: CDN/public content via Edge auto-publish + snapshot boot",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:13Z",
+      "date": "2026-12-13T11:40:20Z",
       "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/decision-memory: Slice B: hybrid retrieval + cited answers + CLI",
+      "label": "Closed issue #15 in GeltraxGT/restless: Fix 1: Cold start slower than polling (handshake round trips)",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:08Z",
+      "date": "2026-12-13T11:10:37Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/skill-composer: Slice C: catalogue snapshot from Skill-Info know.md",
+      "label": "Closed issue #6 in GeltraxGT/restless: Integration: fresh clone verify",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:30:02Z",
+      "date": "2026-12-13T11:05:43Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/commit-composer: Slice C: CLI compose/list",
+      "label": "Closed issue #5 in GeltraxGT/restless: Slice D: demo + bench + docs",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:29:59Z",
+      "date": "2026-12-13T10:59:16Z",
       "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/commit-composer: Slice A: ingest + mapping + MIDI/WAV/poster",
+      "label": "Closed issue #2 in GeltraxGT/restless: Slice A: core protocol + client + server",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:29:33Z",
+      "date": "2026-12-13T10:58:00Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/living-readme: Slice C: generator CLI, demo page, refresh workflow",
+      "label": "Closed issue #4 in GeltraxGT/restless: Slice C: Bridge + CLI",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:29:32Z",
+      "date": "2026-12-13T10:56:27Z",
       "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/decision-memory: Slice A: ingest + decision extraction + secret scan",
+      "label": "Closed issue #3 in GeltraxGT/restless: Slice B: Edge + Blob",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:29:30Z",
+      "date": "2026-12-13T10:46:39Z",
       "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/living-readme: Slice A: activity state mapping + real-data fetch",
+      "label": "Closed issue #3 in GeltraxGT/current-protocol: Slice C: web demo",
       "count": 1
     },
     {
-      "date": "2026-12-12T13:28:58Z",
+      "date": "2026-12-13T10:46:38Z",
       "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/bug-zoo: Slice A: core \u2014 specimens, harness, fixer agents",
+      "label": "Closed issue #1 in GeltraxGT/current-protocol: Slice A: core simulation",
       "count": 1
     },
     {
-      "date": "2026-12-12T10:50:53Z",
+      "date": "2026-12-13T10:46:37Z",
       "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/agent-swarm-theatre: Slice C: specs, shows tooling and CLI",
+      "label": "Closed issue #2 in GeltraxGT/current-protocol: Slice B: SPEC, bench, CLI",
       "count": 1
     },
     {
-      "date": "2026-12-12T10:50:29Z",
+      "date": "2026-12-13T10:45:25Z",
       "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/agent-swarm-theatre: Slice B: theatre web UI (live + replay)",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12T10:50:26Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/agent-swarm-theatre: Slice A: orchestrator, worker agents, event system",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12T07:42:46Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/paper-to-playable: Slice C: CLI + gallery web UI",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12T07:42:40Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/paper-to-playable: Slice B: template library (\u22658 playable families)",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12T07:42:35Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/paper-to-playable: Slice A: ingest + extraction + classifier",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12T07:03:37Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/ci-healer: Slice C: PR flow + dashboard web UI",
-      "count": 1
-    },
-    {
-      "date": "2026-12-12T07:03:34Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/ci-healer: Slice B: diagnosis engine + fix generators + safety rails + CLI",
+      "label": "Closed issue #7 in GeltraxGT/current-protocol: Integration: benchmark numbers, README, screenshots",
       "count": 1
     }
   ]

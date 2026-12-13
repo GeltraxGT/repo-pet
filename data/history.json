@@ -5,5 +5,12 @@
     "xp": 4968,
     "stage": "elder",
     "mood": "thriving"
+  },
+  {
+    "date": "2026-12-13",
+    "health": 88,
+    "xp": 21000,
+    "stage": "legendary",
+    "mood": "thriving"
   }
 ]
