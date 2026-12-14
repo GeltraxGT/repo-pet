@@ -1,178 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T13:43:03.763463Z",
+  "generated_at": "2026-12-14T14:40:38.634777Z",
   "username": "GeltraxGT",
   "source": "github-graphql+public-events",
   "totals": {
-    "commits_12m": 5477,
-    "pull_requests_opened_12m": 588,
-    "pull_requests_merged_12m": 577,
+    "commits_12m": 5486,
+    "pull_requests_opened_12m": 592,
+    "pull_requests_merged_12m": 581,
     "reviews_12m": 0,
     "issues_opened_12m": 532,
     "issues_closed_12m": 505,
-    "contributions_12m": 6698
+    "contributions_12m": 6711
   },
   "recent": {
-    "commits_7d": 3326,
-    "commits_28d": 3417,
+    "commits_7d": 3343,
+    "commits_28d": 3430,
     "active_days_28d": 11,
-    "last_active_date": "2026-12-13",
+    "last_active_date": "2026-12-14",
     "days_since_active": 0
   },
   "pet": {
     "name": "Pip",
     "stage": "legendary",
     "stage_index": 5,
-    "level": 29,
-    "xp": 21000,
+    "level": 30,
+    "xp": 21081,
     "xp_next_stage": null,
     "health": 88,
     "mood": "thriving"
   },
-  "feeding_log": [
-    {
-      "date": "2026-12-13T12:58:08Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/restless-go: Docs: restless Go page + Mandala real SDK",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T12:56:28Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/restless-go: E2E proof vs reference Node server",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T12:56:27Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/restless-go: Go client from SPEC.md alone (stranger test)",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T12:41:46Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #35 in GeltraxGT/restless: Language independence 1b: language-neutral conformance vectors over raw WebSock\u2026",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T12:41:44Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #34 in GeltraxGT/restless: Language independence 1a: SPEC audit \u2014 implementable from spec alone",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T12:18:20Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #4 in GeltraxGT/pulseboard: Public board read path is a stateful socket, not CDN-native",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T12:14:35Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/pulseboard: Cold start: wire HTTP bootstrap snapshot + service-worker shell/snapshot cache\u2026",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T12:13:14Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #28 in GeltraxGT/restless: Edge snapshot handler serves identity only \u2014 add gzip/br content negotiation (a\u2026",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T12:10:25Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/pulseboard: Persistence: board state is in-memory only and lost on restart",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T11:53:22Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #20 in GeltraxGT/restless: Fix 6: Bridge third-party completeness \u2014 OpenAPI, CORS, webhook HMAC, error sha\u2026",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T11:53:19Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #19 in GeltraxGT/restless: Fix 5: Maturity \u2014 pluggable stores, Redis adapter, multi-node fanout",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T11:53:16Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #17 in GeltraxGT/restless: Fix 3: Debugging \u2014 make Restless curl-able",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T11:53:12Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #16 in GeltraxGT/restless: Fix 2: Bulk rewrites collapse diff advantage",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T11:53:02Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #18 in GeltraxGT/restless: Fix 4: CDN/public content via Edge auto-publish + snapshot boot",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T11:40:20Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #15 in GeltraxGT/restless: Fix 1: Cold start slower than polling (handshake round trips)",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T11:10:37Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #6 in GeltraxGT/restless: Integration: fresh clone verify",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T11:05:43Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #5 in GeltraxGT/restless: Slice D: demo + bench + docs",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T10:59:16Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/restless: Slice A: core protocol + client + server",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T10:58:00Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #4 in GeltraxGT/restless: Slice C: Bridge + CLI",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T10:56:27Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/restless: Slice B: Edge + Blob",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T10:46:39Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #3 in GeltraxGT/current-protocol: Slice C: web demo",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T10:46:38Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #1 in GeltraxGT/current-protocol: Slice A: core simulation",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T10:46:37Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #2 in GeltraxGT/current-protocol: Slice B: SPEC, bench, CLI",
-      "count": 1
-    },
-    {
-      "date": "2026-12-13T10:45:25Z",
-      "kind": "closed_issue",
-      "label": "Closed issue #7 in GeltraxGT/current-protocol: Integration: benchmark numbers, README, screenshots",
-      "count": 1
-    }
-  ]
+  "feeding_log": []
 }
