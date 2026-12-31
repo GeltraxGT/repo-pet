@@ -131,5 +131,12 @@
     "xp": 21304,
     "stage": "legendary",
     "mood": "content"
+  },
+  {
+    "date": "2026-12-31",
+    "health": 52,
+    "xp": 21301,
+    "stage": "legendary",
+    "mood": "content"
   }
 ]
