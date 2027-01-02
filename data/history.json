@@ -145,5 +145,12 @@
     "xp": 21291,
     "stage": "legendary",
     "mood": "sleeping"
+  },
+  {
+    "date": "2027-01-02",
+    "health": 41,
+    "xp": 21272,
+    "stage": "legendary",
+    "mood": "sleeping"
   }
 ]
